@@ -2,6 +2,6 @@ The idea of zukunft.com is that for all kind of calculations only three basic el
 
 * [numbers](https://github.com/zukunft/zukunft.com/wiki/Idea-number)
 
-* words
+* [words](https://github.com/zukunft/zukunft.com/wiki/Idea-words)
 
 * formulas
