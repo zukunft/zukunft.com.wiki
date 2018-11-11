@@ -1,4 +1,4 @@
 [Idea](https://github.com/zukunft/zukunft.com/wiki/Idea)
 
-code overview
+[Code overview](https://github.com/zukunft/zukunft.com/wiki/Code-overview)
 
