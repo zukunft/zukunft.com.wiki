@@ -1,1 +1,2 @@
-Welcome to the zukunft.com wiki!
+[Idea](https://github.com/zukunft/zukunft.com/wiki/Idea)
+
