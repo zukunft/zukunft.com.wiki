@@ -4,4 +4,4 @@ The idea of zukunft.com is that for all kind of calculations only three basic el
 
 * [words](https://github.com/zukunft/zukunft.com/wiki/Idea-words)
 
-* formulas
+* [formulas](https://github.com/zukunft/zukunft.com/wiki/Idea-formulas)
