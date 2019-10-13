@@ -1,0 +1,2 @@
+These word types can be assigned:
+* scaling - the linked scaling formula is used. E.g. a number with the word "mio" is multiplied with 1'000'000 if use in the same formula with a number that does not have any scaling word and "one" is assumed.
