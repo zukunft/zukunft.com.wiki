@@ -5,3 +5,7 @@
 2. Define what the "**right decision**" is: Because we can measure what "a problem" is, we can now calculate which decision makes the least problems. "Just" calculate the solution that leads to the **maximum median "happy time points"** for everyone that is influenced by the decision.
 
 Based on this method decision can be transparent, if all numbers used to find the solution are published, and the [availability heuristic](https://en.wikipedia.org/wiki/Availability_heuristic) can be avoided.
+
+This is not discriminatory for elder, because the target is maximizing the median "happy time points" and not to play the young off against the elder.
+
+To use this solving for the [Trolley-problem](https://de.wikipedia.org/wiki/Trolley-Problem) is improper, because the target is always to look at all aspects. So the target to avoid a Trolley-problem, not to solve it.
