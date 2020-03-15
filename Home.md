@@ -1,4 +1,4 @@
-My problem is that for my decisions I could take much more facts into account, than I am [aware](https://en.wikipedia.org/wiki/Availability_heuristic) of. And more and more facts are published on the internet every day.
+My problem is that for my [decisions] I could take much more facts into account, than I am [aware](https://en.wikipedia.org/wiki/Availability_heuristic) of. And more and more facts are published on the internet every day.
 
 The main [Idea](https://github.com/zukunft/zukunft.com/wiki/Idea) of zukunft.com is to support humans when doing complex decisions. For example, if you would been asked for CO2-emissions caused by 1 kg of rice, you would basically know, which number you have been asked for. But if you select your lunch, usually you don't ask questions like these, because calculating the CO2-emissions of you lunch would take too long.
 
