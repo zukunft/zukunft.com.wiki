@@ -8,4 +8,4 @@ Based on this method decision can be transparent, if all numbers used to find th
 
 This is not discriminatory for elder, because the target is maximizing the median "happy time points" and not to play the young off against the elder.
 
-To use this solving for the [Trolley-problem](https://en.wikipedia.org/wiki/Trolley_problem) is improper, because the target is always to look at all aspects. So the target to avoid a Trolley-problem, not to solve it.
+To use this for solving the [Trolley-problem](https://en.wikipedia.org/wiki/Trolley_problem) is improper, because the target is always to look at all aspects. So the target to avoid a Trolley-problem, not to solve it.
