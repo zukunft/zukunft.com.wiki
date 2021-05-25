@@ -1,0 +1,1 @@
+Phrases are either a single [word](https://github.com/zukunft/zukunft.com/wiki/Words) or a triple. 
