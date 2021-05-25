@@ -1,4 +1,4 @@
-Some predicates are symmetric, while others are asymmetric. This is why some predicates have a predefined functionality:
+A predicate use to connect two [phrases](https://github.com/zukunft/zukunft.com/wiki/Phrases). Some predicates are symmetric, while others are asymmetric and most predicates have a predefined functionality:
 * **is** implies that all formulas are inherent from the parent
 * **contains** is the opposite of **is**. Is an is relation is saved the program prevents to save both sides.
 * **can contain** 
