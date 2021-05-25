@@ -1,1 +1,1 @@
-Phrases are either a single [word](https://github.com/zukunft/zukunft.com/wiki/Words) or a triple. 
+Phrases are either a single [word](https://github.com/zukunft/zukunft.com/wiki/Words) or a [triple](https://github.com/zukunft/zukunft.com/wiki/Triple). So 'Zurich' is a phrase of type word, which links to the triples 'Zurich (City)', 'Zurich (Canton)' and 'Zurich Insurance'.
